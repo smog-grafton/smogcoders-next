@@ -1,0 +1,31 @@
+{
+  "paths": [
+    "/",
+    "/work",
+    "/services",
+    "/studio",
+    "/contact",
+    "/services/brand-identity",
+    "/services/campaign-artwork",
+    "/services/website-design",
+    "/services/website-development",
+    "/services/business-systems",
+    "/services/mobile-apps",
+    "/services/app-publishing",
+    "/services/online-radio",
+    "/services/event-livestreaming",
+    "/services/music-production",
+    "/services/server-cloud",
+    "/services/network-management",
+    "/services/fleet-management",
+    "/work/narabox-tv",
+    "/work/studiopass",
+    "/work/zuri-ride",
+    "/work/the-complete-clergyman",
+    "/work/tydy-finance",
+    "/work/christian-power-ministries",
+    "/work/eava-visual-arts",
+    "/unknown-page"
+  ],
+  "issues": []
+}

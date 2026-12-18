@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="#171614">
+<defs><filter id="grain" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="linear" slope="2.9" intercept="-1"/><feFuncG type="linear" slope="2.9" intercept="-1"/><feFuncB type="linear" slope="2.9" intercept="-1"/></feComponentTransfer></filter></defs>
+<path fill="#ff5318" d="M0 0h600v600H0z"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="bold" letter-spacing="1">
+<text x="28" y="33">KAMPALA RADIO</text><text x="572" y="33" text-anchor="end">STEREO  /  SC—01</text>
+<g transform="translate(5 5) scale(.86 1)"><g transform="translate(24 56) scale(1.025 .96)" fill-rule="evenodd">
+<path d="M158 52H108Q105 36 80 36Q56 36 56 48C56 68 158 47 158 111Q158 165 80 165Q1 165 0 105H52Q55 126 83 126Q107 126 107 113C107 92 6 115 6 51Q6 -1 82 -1Q153 -1 158 52Z"/>
+<path d="M163 0h49v34h-49zM163 41h49v120h-49z"/>
+<path d="M301 0h49v161h-47v-14q-12 18-36 18-51 0-51-64t54-64q20 0 31 15zM264 101q0 27 20 27t20-27-20-27-20 27z"/>
+<path d="M489 111H402q1 22 22 22 13 0 17-10h47q-13 42-66 42-69 0-69-63 0-65 68-65 71 0 68 74zM402 87h40q-2-18-20-18t-20 18z" transform="translate(0 0) scale(.99 1)"/>
+</g></g>
+<path fill-rule="evenodd" d="M466 59h65q44 0 44 39 0 23-20 32 25 7 25 37 0 47-48 47h-66zM508 95v24h15q13 0 13-12t-13-12zM508 150v27h18q14 0 14-14t-15-13z"/>
+<circle cx="304" cy="376" r="148" fill="#ffe7bc"/>
+<g stroke="#161614" stroke-width="7.2" fill="none" transform="translate(0 10)"><path d="M-30 231 C 105 251 105 596 296 490 S 493 159 651 239" />
+<path d="M-30 243 C 105 263 105 585 296 479 S 493 171 651 251" />
+<path d="M-30 255 C 105 275 105 574 296 468 S 493 183 651 263" />
+<path d="M-30 267 C 105 287 105 563 296 457 S 493 195 651 275" />
+<path d="M-30 279 C 105 299 105 552 296 446 S 493 207 651 287" />
+<path d="M-30 291 C 105 311 105 541 296 435 S 493 219 651 299" />
+<path d="M-30 303 C 105 323 105 530 296 424 S 493 231 651 311" />
+<path d="M-30 315 C 105 335 105 519 296 413 S 493 243 651 323" />
+<path d="M-30 327 C 105 347 105 508 296 402 S 493 255 651 335" />
+<path d="M-30 339 C 105 359 105 497 296 391 S 493 267 651 347" />
+<path d="M-30 351 C 105 371 105 486 296 380 S 493 279 651 359" />
+<path d="M-30 363 C 105 383 105 475 296 369 S 493 291 651 371" />
+<path d="M-30 375 C 105 395 105 464 296 358 S 493 303 651 383" />
+<path d="M-30 387 C 105 407 105 453 296 347 S 493 315 651 395" />
+<path d="M-30 399 C 105 419 105 442 296 336 S 493 327 651 407" />
+<path d="M-30 411 C 105 431 105 431 296 325 S 493 339 651 419" />
+<path d="M-30 423 C 105 443 105 420 296 314 S 493 351 651 431" />
+<path d="M-30 435 C 105 455 105 409 296 303 S 493 363 651 443" />
+<path d="M-30 447 C 105 467 105 398 296 292 S 493 375 651 455" />
+<path d="M-30 459 C 105 479 105 387 296 281 S 493 387 651 467" />
+<path d="M-30 471 C 105 491 105 376 296 270 S 493 399 651 479" />
+<path d="M-30 483 C 105 503 105 365 296 259 S 493 411 651 491" /></g>
+<path d="M28 539h544v2H28zM79 552H42L28 565h38zM65 567H28l14 13h37z"/>
+<text x="96" y="565" font-size="15">SIDE B</text><text x="96" y="581" font-size="11">A SMOG CODERS SESSION</text>
+<text x="332" y="574" text-anchor="middle" font-size="17">KLA / UG</text>
+<rect x="450" y="552" width="1" height="29"/>
+<rect x="452.95" y="552" width="2" height="29"/>
+<rect x="455.9" y="552" width="0.65" height="29"/>
+<rect x="458.85" y="552" width="2.5" height="29"/>
+<rect x="461.8" y="552" width="1.5" height="29"/>
+<rect x="464.75" y="552" width="0.3" height="29"/>
+<rect x="467.7" y="552" width="2.9" height="29"/>
+<rect x="470.65" y="552" width="1" height="29"/>
+<rect x="473.6" y="552" width="2" height="29"/>
+<rect x="476.55" y="552" width="0.65" height="29"/>
+<rect x="479.5" y="552" width="2.5" height="29"/>
+<rect x="482.45" y="552" width="1.5" height="29"/>
+<rect x="485.4" y="552" width="0.3" height="29"/>
+<rect x="488.35" y="552" width="2.9" height="29"/>
+<rect x="491.3" y="552" width="1" height="29"/>
+<rect x="494.25" y="552" width="2" height="29"/>
+<rect x="497.2" y="552" width="0.65" height="29"/>
+<rect x="500.15" y="552" width="2.5" height="29"/>
+<rect x="503.1" y="552" width="1.5" height="29"/>
+<rect x="506.05" y="552" width="0.3" height="29"/>
+<rect x="509" y="552" width="2.9" height="29"/>
+<rect x="511.95" y="552" width="1" height="29"/>
+<rect x="514.9" y="552" width="2" height="29"/>
+<rect x="517.85" y="552" width="0.65" height="29"/>
+<rect x="520.8" y="552" width="2.5" height="29"/>
+<rect x="523.75" y="552" width="1.5" height="29"/>
+<rect x="526.7" y="552" width="0.3" height="29"/>
+<rect x="529.65" y="552" width="2.9" height="29"/>
+<rect x="532.6" y="552" width="1" height="29"/>
+<rect x="535.55" y="552" width="2" height="29"/>
+<rect x="538.5" y="552" width="0.65" height="29"/>
+<rect x="541.45" y="552" width="2.5" height="29"/>
+<rect x="544.4" y="552" width="1.5" height="29"/>
+<rect x="547.35" y="552" width="0.3" height="29"/>
+<rect x="550.3" y="552" width="2.9" height="29"/>
+<rect x="553.25" y="552" width="1" height="29"/>
+<rect x="556.2" y="552" width="2" height="29"/>
+<rect x="559.15" y="552" width="0.65" height="29"/>
+<rect x="562.1" y="552" width="2.5" height="29"/>
+<rect x="565.05" y="552" width="1.5" height="29"/>
+<rect x="568" y="552" width="0.3" height="29"/>
+<rect x="570.95" y="552" width="2.9" height="29"/>
+</g>
+<path fill="none" stroke="#ffa05d" stroke-width="3" d="M2 599V2H600" opacity=".65"/>
+<path filter="url(#grain)" opacity=".33" d="M0 0h600v600H0z"/>
+</svg>
